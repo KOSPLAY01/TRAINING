@@ -1,0 +1,17 @@
+{
+  "name": "qr-code",
+  "version": "1.0.0",
+  "description": "my qr image maker",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Alex",
+  "license": "ISC",
+  "dependencies": {
+    "@inquirer/prompts": "^7.2.3",
+    "inquirer": "^12.3.2",
+    "qr-image": "^3.2.0"
+  }
+}
