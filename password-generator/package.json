@@ -1,0 +1,17 @@
+{
+  "name": "password-generator-cli",
+  "version": "1.0.0",
+  "description": "A configurable password generator CLI using inquirer and crypto",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["password", "generator", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^9.0.0",
+    "clipboardy": "^3.0.0"
+  }
+}
